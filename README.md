@@ -10,7 +10,7 @@ Este projeto serve como um espaço seguro para praticar fluxos de trabalho com G
 
 1. Clone o repositório
 2. Explore os arquivos
-3. Faça suas alteraçoes
+3. Faça suas alterações
 4. Abra um pull request
 
 ## Contribuindo
